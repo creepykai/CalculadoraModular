@@ -21,4 +21,12 @@ int multiplicar(int a, int b);
  * @return Devuelve 0 si el divisor es 0.
  */
 int dividir(int a, int b);
+/**
+* @brief Calcula la potencia de un número entero.
+* @param base La base.
+* @param exponente El exponente.
+* @return Devuelve 'base' elevado al 'exponente'. 
+* @note Devuelve 1 si el exponente es 0. Devuelve 0 si el exponente es negativo (simplificación).
+*/
+int potencia(int base, int exponente);
 #endif
